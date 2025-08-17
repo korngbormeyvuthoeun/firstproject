@@ -1,0 +1,399 @@
+:root {
+    --primary: #b084f1;
+    --bg: #f7f4ff;
+    --white: #fff;
+    --gray: #495057;
+    --card-shadow: 0 3px 8px rgba(140, 130, 214, 0.07);
+}
+body {
+    margin: 0; 
+    background: var(--bg); 
+    font-family: 'Segoe UI', sans-serif; 
+    color: var(--gray);
+}
+header {
+    background: linear-gradient(90deg, #b084f1 60%, #91a4fa 100%);
+    padding: 1rem 1.5rem 1.2rem 1.5rem;
+    height: 50px;
+    color: var(--white);
+    border-radius: 0 0 1.5rem 1.5rem;
+}
+.profile {
+    display: flex; align-items: center; gap: 1rem;
+}
+.avatar {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px #704fc010;
+}
+.greeting { margin: 0; font-size: 0.97rem; opacity: 0.9;}
+.username { margin: 0; font-weight: 600;}
+.notif {margin-left:auto; font-size: 1.2rem;}
+
+main {
+    padding: 1rem 1.5rem 6rem 1.5rem;
+    max-width: 400px;
+    margin: -1.2rem auto 0;
+}
+
+.journey-section h2 {margin: 1.2rem 0 0 0;}
+.journey-section .subtitle {margin: 0; color: #b4a7d6;}
+.streak-box {
+    background: var(--white);
+    border-radius: 1.2rem;
+    padding: 1.1rem;
+    display: flex; align-items: center; gap: 1.2rem;
+    margin: 1.1rem 0 1.8rem 0;
+    box-shadow: var(--card-shadow);
+}
+.streak-number {
+    background: var(--primary);
+    color: #fff;
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: flex; justify-content: center; align-items: center;
+}
+.streak-title {margin: 0; font-weight: 600;}
+.streak-desc {margin: 0; color: #a491f3; font-size: 0.92rem;}
+
+.stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+:root {
+    --white: #ffffff;
+    --primary-color: #4f46e5; /* Indigo */
+    --card-bg: linear-gradient(135deg, #ffffff, #f9fafb);
+    --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --card-hover-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.stat-grid {
+    display: grid;
+    gap: 1.2rem;
+}
+
+.stat {
+    background: var(--card-bg);
+    border-radius: 1rem;
+    padding: 1.2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1rem;
+    color: #1f2937;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.stat {
+    background: var(--card-bg);
+    border-radius: 1rem;
+    padding: 1.2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1rem;
+    color: #1f2937;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+/* Text styling */
+.stat span:first-child {
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.stat {
+    background: var(--card-bg);
+    border-radius: 1rem;
+    padding: 1.2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1rem;
+    color: #1f2937;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    transition: all 0.25s ease;
+}
+/*grid styling*/
+.stat {
+    background: rgb(255, 255, 255);
+    border-radius: 1rem;
+    padding: 1.2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1rem;
+    color: #1f2937;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    box-shadow: var(--card-shadow);
+    cursor: pointer;
+    text-align: left;
+    font-family: 'Inter', sans-serif;
+    outline: none;
+    transition: box-shadow 0.25s, transform 0.25s; /* Removed filter transition so strip stays same */
+}
+
+/* Thinner right color strip */
+.stat:nth-child(1) {
+    border-right: 6px solid #ffebee; /* pastel pink */
+}
+
+.stat:nth-child(2) {
+    border-right: 6px solid #e3f2fd; /* pastel blue */
+}
+
+.stat:nth-child(3) {
+    border-right: 6px solid #e8f5e9; /* pastel green */
+}
+
+.stat:nth-child(4) {
+    border-right: 6px solid #fff9c4; /* pastel yellow */
+}
+
+/* Hover effect - keep strip unchanged */
+.stat:hover {
+    box-shadow: var(--card-hover-shadow);
+    transform: translateY(-2px);
+}
+
+/* Active - keep strip unchanged */
+.stat:active {
+    transform: translateY(0);
+    box-shadow: var(--card-shadow);
+}
+
+
+
+
+/* Quick Actions Butto*/
+.log-meal-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 0.75rem; /* slightly sharper modern radius */
+    padding: 0.9rem 1.2rem;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 auto 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    justify-content: center;
+    transition: 
+        background-color 0.25s ease,
+        transform 0.15s ease,
+        box-shadow 0.25s ease;
+}
+
+.log-meal-btn:hover {
+    background: #ba9ce3; /* keep your hover color */
+    transform: translateY(-2px) scale(1.00); /* slight lift effect */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.log-meal-btn:active {
+    transform: translateY(0) scale(1); /* no fade on click, just snap back */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.log-meal-btn:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(186,156,227,0.4);
+}
+
+/* Quick Actions */
+.get-thaeklunplus-btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 0.75rem; /* modern, slightly sharper radius */
+    padding: 0.9rem 1.2rem;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 auto 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    justify-content: center;
+    transition: 
+        background-color 0.25s ease,
+        transform 0.15s ease,
+        box-shadow 0.25s ease;
+}
+
+.get-thaeklunplus-btn:hover {
+    background: #ba9ce3;
+    transform: translateY(-2px) scale(1.0); /* lift + little grow */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.get-thaeklunplus-btn:active {
+    transform: translateY(0) scale(1); /* snap back cleanly */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.get-thaeklunplus-btn:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(186,156,227,0.4);
+}
+
+/* For You Section */
+.for-you h3 {
+    margin-top: 2.2rem;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Card row - nice scrolling */
+.cards {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.3rem;
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar cleanly */
+.cards::-webkit-scrollbar {
+    height: 0;
+}
+
+/* Each card */
+.card {
+    background: var(--white);
+    border-radius: 1.1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    min-width: 150px;
+    width: 150px;
+    padding-bottom: 0.5rem;
+    scroll-snap-align: start;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+    overflow: hidden; /* ensures nothing sticks out, including image */
+}
+
+
+/* Lift on hover */
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Card image effects */
+.card img {
+    width: 100%;
+    /* Limit height so it never feels too big */
+    height: 76px;
+    object-fit: cover;
+    border-radius: 1.1rem 1.1rem 0 0;
+    transition: transform 0.4s ease;
+    display: block;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+/* Card content spacing */
+.card-content {
+    padding: 0.5rem 0.7rem;
+}
+
+/* Title & text */
+.card-content h4 {
+    margin: 0 0 0.35rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.card-content p {
+    margin: 0 0 0.35rem;
+    color: #777;
+    font-size: 0.90rem;
+}
+
+/* Tag styling - more modern */
+.card-content .tag {
+    background: #e3ffeb;
+    color: #69a98a;
+    font-size: 0.8em;
+    font-weight: 500;
+    border-radius: 0.4em;
+    padding: 0.2em 0.6em;
+    display: inline-block;
+}
+
+/* Icons or inline text */
+.card-content span {
+    font-size: 0.92em;
+    margin-right: 0.21em;
+}
+
+/* Bottom nav stays same, just polish */
+nav {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.06);
+    z-index: 109;
+    font-size: 0.97rem;
+    border-radius: 1.1rem 1.1rem 0 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0.4rem 0;
+    justify-content: space-around;
+}
+
+nav li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #805ff1;
+}
+
+nav li span {
+    font-size: 1.32rem;
+}
+
+@media (max-width: 500px) {
+    main {
+        padding: 1rem 0.3rem 6rem 0.3rem;
+    }
+}

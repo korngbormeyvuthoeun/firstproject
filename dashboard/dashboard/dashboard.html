@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Your Health Journey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <header>
+        <div class="profile">
+            <img src="../../Image/profile-icon-design-free-vector.jpg" alt="Profile" class="avatar">
+            <div>
+                <p class="greeting">Hi! It’s great to see you,</p>
+                <p class="username">Bormey</p>
+            </div>
+            <span class="notif">🔔</span>
+        </div>
+    </header>
+    <main>
+        <section class="journey-section">
+            <h2>Your Health Journey</h2>
+            <p class="subtitle">Keep up the great work!</p>
+            <div class="streak-box">
+                <div class="streak-number">7</div>
+                <div>
+                    <p class="streak-title">🔥 Daily Streak</p>
+                    <p class="streak-desc">You're on the right track, stay healthy and motivated!</p>
+                </div>
+            </div>
+<div class="stat-grid">
+    <button class="stat on-time" id="medicationbtn">
+    <span>Medication</span>
+    <span class="stat-info">2/2 taken today</span>
+    </button>
+    <button class="stat w-intake">
+        <span>Water Intake</span>
+        <span class="stat-info">6/8 glasses</span>
+    </button>
+    <button class="stat food">
+        <span>Food Log</span>
+        <span class="stat-info">3/3 meals logged</span>
+    </button>
+    <button class="stat exercise">
+        <span>Exercise</span>
+        <span class="stat-info">30 min today</span>
+    </button>
+</div>
+
+<section class="quick-actions">
+    <h3>Quick Actions</h3>
+    <button id="logMealBtn" class="log-meal-btn">📷 Log Your Meal</button>
+
+    <!-- New quick action button below -->
+    <button id="getTheaklunPlusBtn" class="get-thaeklunplus-btn">✨ Get Thaeklun Plus</button>
+</section>
+
+        </section>
+        <section class="for-you">
+            <h3>For You</h3>
+            <div class="cards">
+                <div class="card">
+                    <img src="../../Image/shutterstock_766320682-fb-scaled.jpg" alt="Fish Amok">
+                    <div class="card-content">
+                        <h4>Fish Amok</h4>
+                        <p>Traditional steamed fish with vegetables</p>
+                        <span>25 min</span>
+                        <span class="tag">Low Sugar</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0723c36?auto=format&fit=crop&w=400&q=80" alt="Green Garden">
+                    <div class="card-content">
+                        <h4>Green Garden</h4>
+                        <p>Healthy options & salads</p>
+                        <span>⭐ 4.8 (120)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <nav>
+        <ul>
+            <li><span>🏠</span><br>Home</li>
+            <li><span>📈</span><br>Progress</li>
+            <li><span>🍽️</span><br>Meals</li>
+            <li><span>👤</span><br>Profile</li>
+        </ul>
+    </nav>
+    <script src="script.js"></script>
+</body>
+</html>

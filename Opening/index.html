@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Splash + Login</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- SPLASH SCREEN -->
+  <div class="splash-screen" id="splash">
+    <h1>
+      Welcome to 
+      <img src="../Image/Diabesties5.png" alt="Logo" class="logo-text" />
+    </h1>
+    <div class="loading-bar">
+      <div class="progress" id="progressBar"></div>
+    </div>
+    <p class="loading-text" id="loadingText">Loading...</p>
+  </div>
+
+  <!-- LOGIN PAGE -->
+  <div class="container hidden" id="loginContainer">
+    <div class="top-section">
+      <div class="avatar">
+        <img src="https://img.icons8.com/ios-filled/100/000000/user.png" alt="avatar" />
+      </div>
+      <h2>Welcome!</h2>
+    </div>
+
+    <div class="form-card">
+      <div class="drag-bar"></div>
+      <form id="loginForm" class="form">
+        <label>Username</label>
+        <input type="text" placeholder="Enter your username" required />
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required />
+
+        <div class="btn-row">
+          <button type="submit" class="btn login">LOG IN</button>
+          <span>Or</span>
+          <button type="button" class="btn signup">SIGN UP</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
